@@ -1,0 +1,8 @@
+Döngü içinde her müşterinin verisi incelenirken birden fazla parametre üzerinden Churn (ayrılma) riski tespiti yapılabilir:
+
+1. aktif_mi == False Durumu: Müşterinin halihazırda pasif olması, hizmeti kullanmayı bıraktığını veya çoktan ayrılma sürecine
+ girdiğini (Direct Churn) gösterir.
+2. sadakat_ayi Kriteri: Şirkette kalma süresi (örneğin 3 veya 6 aydan daha kısa) düşük olan yeni müşteriler, marka bağlılığı 
+henüz oluşmadığı için yüksek Churn risk grubundadır.
+3. aylik_ucret Kriteri: Aylık fatura tutarı yüksek olan müşteriler fiyat hassasiyetine sahiptir. Bu müşteriler, rakiplerin
+ daha uygun fiyatlı tekliflerine geçiş yapmaya (Churn olmaya) en eğilimli gruptur.
