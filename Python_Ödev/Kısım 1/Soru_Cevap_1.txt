@@ -1,3 +1,1 @@
-Müşteri bilgilerini sözlük içinde saklamak, verilere indeks numaraları yerine "Anahtar-Değer" ilişkisiyle erişmemizi sağlar. 
-Bu durum kodun okunabilirliğini artırır. Ayrıca listelerdeki gibi elemanların sırasına bağımlı kalınmadığı için veriye erişim 
-daha güvenli, hızlı ve esnektir.
+Müşteri bilgilerini sözlük içinde saklamak, verilere indeks numaraları yerine "Anahtar-Değer" ilişkisiyle erişmemizi sağlar.Bu durum kodun okunabilirliğini artırır.Ayrıca listelerdeki gibi elemanların sırasına bağımlı kalınmadığı için veriye erişim daha güvenli, hızlı ve esnektir.
